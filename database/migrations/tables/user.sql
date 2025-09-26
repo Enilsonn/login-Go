@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS users (
+    id BIGSERIAL PRIMARY KEY,
+    email TEXT NOT NULL,
+    password TEXT NOT NULL,
+    status BOOLEAN NOT NULL DEFAULT TRUE,
+    registration_data TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
